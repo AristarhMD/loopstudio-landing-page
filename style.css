@@ -1,0 +1,399 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Colors */
+  --c-w: #fff;
+  --c-bck: #000;
+  --c-g: #d8d8d8;
+  --c-b-10: #e5eaf1;
+  --c-b-05: #;
+
+  --g-1: linear-gradient(to left, #00000000 0%, #00000099 100%);
+
+  /* Typography */
+  /* --font-size */
+  --fs-72: 4.5rem;
+  --fs-48: 3rem;
+  --fs-40: 2.5rem;
+  --fs-32: 2rem;
+  --fs-24: 1.5rem;
+  --fs-15: 0.9375rem;
+  --fs-14: 0.875rem;
+  /* --font-weight */
+  --fw-regular: 400;
+  --fw-light: 300;
+  /* --line-height */
+  --lh-165: 165%;
+  --lh-100: 100%;
+  /* --letter-space */
+  --ls-5: 5px;
+
+  /* Spacing */
+  --s-96: 6rem;
+  --s-80: 5rem;
+  --s-64: 4rem;
+  --s-56: 3.5rem;
+  --s-52: 3.25rem;
+  --s-48: 3rem;
+  --s-40: 2.5rem;
+  --s-32: 2rem;
+  --s-24: 1.5rem;
+  --s-20: 1.25rem;
+  --s-16: 1rem;
+  --s-8: 0.5rem;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--c-w);
+  overflow-x: hidden;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Hidden nav */
+
+.hidden-mob-nav,
+.desktop {
+  display: none;
+}
+
+.show-mob-nav {
+  display: initial;
+  position: fixed;
+  width: 100%;
+  height: 100vh;
+  padding: var(--s-40) var(--s-24);
+  top: 0;
+  left: 0;
+  background-color: #000;
+  z-index: 5;
+}
+
+.hidden-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-24);
+}
+
+.hidden-list-item {
+  align-self: flex-start;
+}
+
+.hidden-list a {
+  font-family: "Josefin Sans", sans-serif;
+  font-size: var(--fs-24);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-100);
+  color: var(--c-w);
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+/* Header */
+.header {
+  min-width: 100vw;
+  height: 40.625rem;
+  padding: var(--s-40) var(--s-24);
+  background:
+    url(images/mobile/image-hero.jpg) no-repeat center/cover,
+    rgba(0, 0, 0, 0.4);
+  background-blend-mode: multiply;
+
+  margin-bottom: var(--s-96);
+  position: relative;
+}
+
+.mob-nav,
+.hidden-mob-nav nav {
+  width: clamp(20.44rem, 100%, 38rem);
+  height: clamp(23.94rem, 58.92%, 27.5rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 0 auto;
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-logo {
+  width: clamp(9rem, 44.04%, 12rem);
+}
+
+.navigation button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.header-hero {
+  padding: var(--s-40);
+  border: 2px solid var(--c-w);
+}
+
+.header-hero h1 {
+  font-family: "Josefin Sans", sans-serif;
+  font-size: var(--fs-40);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-100);
+  color: var(--c-w);
+  text-transform: uppercase;
+}
+
+/* Main content */
+.main-content {
+  width: clamp(20.44rem, 87.2%, 38rem);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-96);
+  margin-bottom: var(--s-96);
+}
+
+/* Description section */
+.description {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--s-48);
+  text-align: center;
+}
+
+.description-text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-24);
+}
+
+.description-text h2 {
+  font-family: "Josefin Sans", sans-serif;
+  text-transform: uppercase;
+  font-size: var(--fs-32);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-100);
+  color: var(--c-bck);
+}
+
+.description-text p {
+  font-family: "Alata", sans-serif;
+  font-size: var(--fs-15);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-165);
+  color: var(--c-bck);
+  opacity: 0.5;
+}
+
+/* Creation */
+.creation {
+  display: flex;
+  flex-direction: column;
+}
+/* Creation header */
+.creation h2 {
+  font-family: "Josefin Sans", sans-serif;
+  font-size: var(--fs-32);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-100);
+  color: var(--c-bck);
+  text-transform: uppercase;
+  text-align: center;
+
+  margin-bottom: var(--s-48);
+}
+
+/* creation cards */
+.creation-cards {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-24);
+  margin-bottom: var(--s-32);
+}
+
+.card {
+  height: 7.5rem;
+  cursor: pointer;
+  position: relative;
+}
+
+.card::before {
+  position: absolute;
+  content: "";
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 73.4%;
+  background: var(--g-1);
+  z-index: 1;
+}
+
+.card:hover h3 {
+  color: var(--c-bck);
+}
+
+.card:hover::before {
+  width: 100%;
+  background: var(--c-w);
+  opacity: 0.75;
+}
+
+.c-1 {
+  background: url(images/mobile/image-deep-earth.jpg) no-repeat center/cover;
+}
+.c-2 {
+  background: url(images/mobile/image-night-arcade.jpg) no-repeat center/cover;
+}
+.c-3 {
+  background: url(images/mobile/image-soccer-team.jpg) no-repeat center/cover;
+}
+.c-4 {
+  background: url(images/mobile/image-grid.jpg) no-repeat center/cover;
+}
+.c-5 {
+  background: url(images/mobile/image-from-above.jpg) no-repeat center/cover;
+}
+.c-6 {
+  background: url(images/mobile/image-pocket-borealis.jpg) no-repeat
+    center/cover;
+}
+.c-7 {
+  background: url(images/mobile/image-curiosity.jpg) no-repeat center/cover;
+}
+.c-8 {
+  background: url(images/mobile/image-fisheye.jpg) no-repeat center/cover;
+}
+
+.card h3 {
+  display: inline-block;
+  font-family: "Josefin Sans", sans-serif;
+  font-size: var(--fs-24);
+  font-weight: var(--fw-light);
+  position: relative;
+  z-index: 2;
+  color: var(--c-w);
+  padding-top: var(--s-52);
+  padding-left: var(--s-20);
+}
+
+/* Creation button */
+.creation-btn {
+  font-family: "Alata", sans-serif;
+  font-size: var(--fs-14);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-100);
+  letter-spacing: var(--ls-5);
+  align-self: center;
+  cursor: pointer;
+  height: var(--s-40);
+  padding: 0 var(--s-40);
+  background-color: transparent;
+  border: 1px solid var(--c-bck);
+}
+
+.creation-btn:hover {
+  background-color: var(--c-bck);
+  color: var(--c-w);
+}
+/* footer */
+.footer {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--c-bck);
+  padding: var(--s-56) 0;
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.footer-img {
+  width: 9rem;
+  margin-bottom: var(--s-40);
+}
+
+.footer-list-faq {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap: var(--s-16);
+  margin-bottom: var(--s-40);
+}
+
+.footer-list-faq a,
+.footer-text {
+  font-family: "Alata", sans-serif;
+  font-size: var(--fs-15);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-165);
+  color: var(--c-w);
+  text-decoration: none;
+}
+
+.footer-list-links {
+  display: flex;
+  align-items: center;
+  gap: var(--s-16);
+  margin-bottom: var(--s-16);
+}
+
+.footer-links-item {
+  cursor: pointer;
+}
+
+.footer-text {
+  opacity: 0.5;
+}
+
+/* Hover over the footer elements */
+
+.footer-list-item,
+.footer-links-item {
+  position: relative;
+}
+
+.footer-list-item:hover::after,
+.footer-links-item:hover::after {
+  position: absolute;
+  content: "";
+  width: var(--s-24);
+  height: 2px;
+  background-color: var(--c-w);
+  top: 100%;
+  right: 50%;
+  transform: translateX(50%);
+  margin-top: var(--s-8);
+}
+
+/* Media query */
+
+@media screen and (min-width: 48rem) {
+  .header {
+    padding: var(--s-64);
+    background:
+      url(images/desktop/image-hero.jpg) no-repeat center/cover,
+      rgba(0, 0, 0, 0.4);
+    background-blend-mode: multiply;
+  }
+
+  .header-hero h1 {
+    font-size: var(--fs-72);
+  }
+}

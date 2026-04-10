@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alata&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <title>Loopstudios landing page</title>
+  </head>
+  <body>
+    <header class="header">
+      <!-- Hidden nav -->
+      <div class="hidden-mob-nav">
+        <nav>
+          <div class="navigation">
+            <img
+              src="images/logo.svg"
+              alt="Loopstudios logo"
+              class="nav-logo"
+            />
+            <button type="button">
+              <img
+                src="images/icon-close.svg"
+                alt="close menu icon"
+                class="close-menu"
+              />
+            </button>
+          </div>
+          <ul class="hidden-list">
+            <li class="hidden-list-item"><a href="#">about</a></li>
+            <li class="hidden-list-item"><a href="#">careers</a></li>
+            <li class="hidden-list-item"><a href="#">events</a></li>
+            <li class="hidden-list-item"><a href="#">products</a></li>
+            <li class="hidden-list-item"><a href="#">support</a></li>
+          </ul>
+        </nav>
+      </div>
+      <!-------->
+      <nav class="mob-nav">
+        <div class="navigation">
+          <img src="images/logo.svg" alt="Loopstudios logo" class="nav-logo" />
+          <button type="button" class="open-menu">
+            <img src="images/icon-hamburger.svg" alt="open menu icon" />
+          </button>
+        </div>
+        <div class="header-hero">
+          <h1>Immersive experiences <span>that</span> deliver</h1>
+        </div>
+      </nav>
+
+      <!-- Hidden nav desktop -->
+      <div class="desktop">
+        <div class="navigation">
+          <nav class="desktop-nav">
+            <img src="images/logo.svg" alt="Loopstudios logo" />
+            <ul class="desktop-nav-list">
+              <li class="desktop-nav-item"><a href="#">about</a></li>
+              <li class="desktop-nav-item"><a href="#">careers</a></li>
+              <li class="desktop-nav-item"><a href="#">events</a></li>
+              <li class="desktop-nav-item"><a href="#">products</a></li>
+              <li class="desktop-nav-item"><a href="#">support</a></li>
+            </ul>
+          </nav>
+
+          <div class="header-hero">
+            <h1>Immersive experiences <span>that</span> deliver</h1>
+          </div>
+        </div>
+      </div>
+      <!-------->
+    </header>
+
+    <main class="main-content">
+      <section class="description">
+        <div class="description-img">
+          <picture>
+            <source
+              media="(min-width: 1440px)"
+              srcset="images/desktop/image-interactive.jpg"
+            />
+            <img
+              src="images/mobile/image-interactive.jpg"
+              alt="Image of the guy in VR glasses"
+            />
+          </picture>
+        </div>
+        <div class="description-text">
+          <h2>The leader in interactive VR</h2>
+          <p>
+            Founded in 2011, Loopstudios has been producing world-class virtual
+            reality projects for some of the best companies around the globe.
+            Our award-winning creations have transformed businesses through
+            digital experiences that bind to their brand.
+          </p>
+        </div>
+      </section>
+
+      <section class="creation">
+        <h2>our creations</h2>
+        <div class="creation-cards">
+          <div class="card c-1">
+            <h3>DEEP<br />EARTH</h3>
+          </div>
+
+          <div class="card c-2">
+            <h3>NIGHT<br />ARCADE</h3>
+          </div>
+
+          <div class="card c-3">
+            <h3>SOCCER<br />TEAM VR</h3>
+          </div>
+
+          <div class="card c-4">
+            <h3>THE<br />GRID</h3>
+          </div>
+
+          <div class="card c-5">
+            <h3>FROM UP<br />ABOVE VR</h3>
+          </div>
+
+          <div class="card c-6">
+            <h3>POCKET<br />BOREALIS</h3>
+          </div>
+
+          <div class="card c-7">
+            <h3>THE<br />CURIOSITY</h3>
+          </div>
+
+          <div class="card c-8">
+            <h3>MAKE IT<br />FISHEYE</h3>
+          </div>
+        </div>
+        <button type="button" class="creation-btn">SEE ALL</button>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-img">
+          <img
+            src="images/logo.svg"
+            alt="Logo of the loopstudios"
+            class="footer-logo"
+          />
+        </div>
+        <ul class="footer-list-faq">
+          <li class="footer-list-item"><a href="#">About</a></li>
+          <li class="footer-list-item"><a href="#">Careers</a></li>
+          <li class="footer-list-item"><a href="#">Events</a></li>
+          <li class="footer-list-item"><a href="#">Products</a></li>
+          <li class="footer-list-item"><a href="#">Support</a></li>
+        </ul>
+
+        <ul class="footer-list-links">
+          <li class="footer-links-item">
+            <img src="images/icon-facebook.svg" alt="Facebook icon" />
+          </li>
+
+          <li class="footer-links-item">
+            <img src="images/icon-twitter.svg" alt="Twitter icon" />
+          </li>
+
+          <li class="footer-links-item">
+            <img src="images/icon-pinterest.svg" alt="Pinterest icon" />
+          </li>
+
+          <li class="footer-links-item">
+            <img src="images/icon-instagram.svg" alt="Instagram icon" />
+          </li>
+        </ul>
+
+        <p class="footer-text">© 2026 Loopstudios. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
